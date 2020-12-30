@@ -12,3 +12,20 @@
 12. Da li želite da se svi podaci koje unesete vide na Vašem profilu?
 13. Koje podatke želite da korisnik mora unijeti pri pravljenju profila?
 14. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
+
+Odgovori na pitanja:
+
+1. Svaki korisnik treba da ima jedinstven username i lozinku. 
+2. Potrebno je da korisnik ima profil sa svim navedenim mogućnostima. 
+3. Artikal treba da ima neke od osnovnih informacija, između ostalog i kategoriju kojoj pripada. Potrebno je da administrator doda predefinisane kategorije. Informacije o artiklu trebaju biti naziv i neki dodatni opis koji može biti u vidu običnog teksta ili nekih polja koja se mogu popuniti kao na OLX-u. Kada se korisnik loguje, neka se prikažu najnoviji dodani artikli za prodaju. 
+4. Potrebno je moći filtrirati artikle po raznim kategorijama, poput cijene, kategoriji kojoj artikal pripada itd.
+5. Aplikacija treba podržavati engleski jezik i b/h/s.
+6. Odgovor na ovo pitanje je djelimično dat u 3. odgovoru. Osim toga tu se treba nalaziti i neka opcija sa search artikla.
+7. Da.
+8. Da. 
+9. Artikle koje korisnik prodaje moguće je označiti kao prodane ili ih trajno obrisati ukoliko više ne postoji mogućnost prodaje istog. Za artikle koje drugi korisnici prodaju potrebno je omogućiti opciju za rezervaciju i naručivanje. 
+10. Da. Nakon što korisnik obriše profil, brišu se i svi artikli koje on prodaje. 
+11. Početna stranica može biti prikaz polja za login ili registraciju.
+12. Potrebno je prikazati sve podatke na profilu jednog korisnika, osim onih podataka koji mu mogu narušiti sigurnost ili privatnost. Dakle, omogućite korisniku da odredi koja polja želi da se prikažu na njegovo profilu.
+13. Podaci potrebni za kreiranje profila su: ime, prezime, username, password, email, adresa i broj telefona. Ukoliko smatrate da je potrebna još neka informacija, osjećajte se slobodno da isto i dodate. 
+14. Nemam nikakvih dodatnih zahtjeva.
